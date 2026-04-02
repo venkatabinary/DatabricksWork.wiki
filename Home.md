@@ -6,3 +6,5 @@ Here is the Classic workspace architecture
 Here is the 
 <img width="1072" height="707" alt="image" src="https://github.com/user-attachments/assets/8a49cc79-15da-4324-b811-838734abe40c" />
 
+https://docs.databricks.com/aws/en/getting-started/high-level-architecture
+
